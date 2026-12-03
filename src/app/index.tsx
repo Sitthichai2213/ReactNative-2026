@@ -1,4 +1,6 @@
+
 import { Link } from "expo-router";
+import React from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
@@ -10,11 +12,24 @@ export default function Index() {
   return (
     <ScrollView style={{ flex: 1 }}>
       <View style={styles.container}>
+
         {exercises.map((ex) => (
-          <Link key={ex} href={`/flexbox/${ex}` as any} style={styles.link}>
-            <Text style={styles.linkText}>{ex.toUpperCase()}</Text>
+          <Link
+            key={ex}
+            href={`/flexbox/${ex}` as any}
+            style={styles.link}
+          >
+            <Text style={styles.linkText}>
+              {ex.toUpperCase()}
+            </Text>
           </Link>
         ))}
+
+        {/* Resort Quiz */}
+        <Link href={"/resort" as any} style={styles.link}>
+          <Text style={styles.linkText}>RESORT</Text>
+        </Link>
+
       </View>
     </ScrollView>
   );

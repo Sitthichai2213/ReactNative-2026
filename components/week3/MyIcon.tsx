@@ -1,0 +1,33 @@
+
+import { FontAwesome6 } from '@react-native-vector-icons/fontawesome6';
+import React from 'react';
+import { Text, TouchableOpacity, View } from 'react-native';
+
+export default function MyIcon(props: any) {
+    return (
+        <View style={{
+            flex: 1,
+            alignItems: 'center'
+        }}>
+            <TouchableOpacity
+                style={{ alignItems: 'center' }}
+                onPress={props.onPress}
+            >
+                <FontAwesome6
+                    name={props.name}
+                    size={props.size}
+                    color={props.color}
+                    iconStyle="solid"
+                />
+
+                <Text style={{
+                    fontSize: 10,
+                    color: 'gray',
+                    marginTop: 5
+                }}>
+                    {props.title}
+                </Text>
+            </TouchableOpacity>
+        </View>
+    );
+}
