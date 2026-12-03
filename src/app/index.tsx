@@ -1,4 +1,3 @@
-
 import { Link } from "expo-router";
 import React from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
@@ -28,6 +27,13 @@ export default function Index() {
         {/* Resort Quiz */}
         <Link href={"/resort" as any} style={styles.link}>
           <Text style={styles.linkText}>RESORT</Text>
+        </Link>
+
+        {/* Week 5 - Health Quiz */}
+        <Link href={"/health" as any} style={styles.link}>
+          <Text style={styles.linkText}>
+            WEEK 5 - HEALTH
+          </Text>
         </Link>
 
       </View>
