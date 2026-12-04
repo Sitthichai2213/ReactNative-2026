@@ -1,3 +1,4 @@
+
 import { Link } from "expo-router";
 import React from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
@@ -12,6 +13,7 @@ export default function Index() {
     <ScrollView style={{ flex: 1 }}>
       <View style={styles.container}>
 
+        {/* Week 2 - Exercises */}
         {exercises.map((ex) => (
           <Link
             key={ex}
@@ -24,13 +26,81 @@ export default function Index() {
           </Link>
         ))}
 
-        {/* Resort Quiz */}
-        <Link href={"/resort" as any} style={styles.link}>
-          <Text style={styles.linkText}>RESORT</Text>
+        {/* Week 2 - Extra Score 1 */}
+        <Link
+          href={"/flexbox/extra1" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            EXTRA SCORE 1
+          </Text>
+        </Link>
+
+        {/* Week 2 - Extra Score 2 */}
+        <Link
+          href={"/flexbox/extra2" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            EXTRA SCORE 2
+          </Text>
+        </Link>
+
+        {/* Week 2 - Challenge Quiz */}
+        <Link
+          href={"/flexbox/challenge" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            CHALLENGE QUIZ
+          </Text>
+        </Link>
+
+        {/* Week 2 - Full Name */}
+        <Link
+          href={"/flexbox/fullname" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            FULL NAME
+          </Text>
+        </Link>
+
+        {/* Week 2 - Name Count */}
+        <Link
+          href={"/flexbox/namecount" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            NAME COUNT
+          </Text>
+        </Link>
+
+        {/* Week 3 - Resort Quiz */}
+        <Link
+          href={"/resort" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            RESORT
+          </Text>
+        </Link>
+
+        {/* Week 3 - Extra Challenge */}
+        <Link
+          href={"/review" as any}
+          style={styles.link}
+        >
+          <Text style={styles.linkText}>
+            REVIEW - EXTRA CHALLENGE
+          </Text>
         </Link>
 
         {/* Week 5 - Health Quiz */}
-        <Link href={"/health" as any} style={styles.link}>
+        <Link
+          href={"/health" as any}
+          style={styles.link}
+        >
           <Text style={styles.linkText}>
             WEEK 5 - HEALTH
           </Text>
